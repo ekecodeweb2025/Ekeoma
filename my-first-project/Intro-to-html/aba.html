@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aba Fashion Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Aba Fashion Hub</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Welcome to Aba Fashion Hub</h2>
+    <p>Discover authentic Aba-made fashion: clothing, shoes, and accessories.</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x200?text=Aba+Shoe" alt="Aba Shoe">
+        <h3>Aba-Made Leather Shoe</h3>
+        <p>₦15,000</p>
+        <button onclick="showDetails('Aba-Made Leather Shoe', 'Premium leather shoes crafted in Ariaria Market.', '₦15,000')">View Details</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x200?text=Aba+Dress" alt="Aba Dress">
+        <h3>Custom Ankara Dress</h3>
+        <p>₦20,000</p>
+        <button onclick="showDetails('Custom Ankara Dress', 'Elegant Ankara dress tailored to your style.', '₦20,000')">View Details</button>
+      </div>
+      <!-- Add more products as needed -->
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+      <label for="phone">Phone (WhatsApp):</label>
+      <input type="tel" id="phone" required>
+      <label for="message">Message:</label>
+      <textarea id="message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Aba Fashion Hub. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
